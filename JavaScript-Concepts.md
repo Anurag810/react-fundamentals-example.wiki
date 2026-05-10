@@ -1,3 +1,20 @@
+# How JavaScript Works ? 🔥& Execution Context 
+Everything in JavaScript happens inside an "execution context".
+
+Execution context has two component
+1. memory component[**variable environment**] 
+-This is the place where all variables and functions are stored as key value pairs.
+ ex: `{key: value ||  n:2;}`
+
+2. code component[**Thread of execution**]
+-This is the place where code is executed one line at a time
+
+Note-
+*JavaScript is a synchronous single-threaded language
+
+- Single threaded means JavaScript can execute once command at a time
+- Synchronous single-threaded that means JavaScript can execute one command at a time in a specific order.
+
 # How JavaScript Code is executed? ❤️& Call Stack
 
 1. Whenever any JavaScript code is executed an execution context is created and it is the Global Execution Context.
